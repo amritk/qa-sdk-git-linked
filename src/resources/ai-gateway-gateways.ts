@@ -228,7 +228,7 @@ export namespace AIGatewayGatewayAigConfigListResponse {
      * Requires customer-provided provider credentials and prevents fallback to Unified Billing.
      */
     byok_only?: boolean;
-    dlp?: Result.Dlp | Result.Dlp2;
+    dlp?: Result.UnionMember0 | Result.UnionMember1;
     guardrails?: Result.Guardrails | null;
     is_default?: boolean;
     log_classification?: boolean;
@@ -277,18 +277,18 @@ export namespace AIGatewayGatewayAigConfigListResponse {
   }
 
   export namespace Result {
-    export interface Dlp {
+    export interface UnionMember0 {
       action: 'BLOCK' | 'FLAG';
       enabled: boolean;
       profiles: Array<string>;
     }
 
-    export interface Dlp2 {
+    export interface UnionMember1 {
       enabled: boolean;
-      policies: Array<Dlp2.Policy>;
+      policies: Array<UnionMember1.Policy>;
     }
 
-    export namespace Dlp2 {
+    export namespace UnionMember1 {
       export interface Policy {
         action: 'FLAG' | 'BLOCK';
         check: Array<'REQUEST' | 'RESPONSE'>;
@@ -389,7 +389,7 @@ export namespace AIGatewayGatewayAigConfigListResponse {
          * @pattern ^[a-zA-Z0-9_-]+$
          */
         id?: string;
-        metadata?: Record<string, Rule.Metadata | Rule.Metadata2>;
+        metadata?: Record<string, Rule.UnionMember0 | Rule.UnionMember1>;
         model?: Rule.Model;
         provider?: Rule.Provider;
         /**
@@ -399,11 +399,11 @@ export namespace AIGatewayGatewayAigConfigListResponse {
       }
 
       export namespace Rule {
-        export interface Metadata {
+        export interface UnionMember0 {
           mode: 'partition';
         }
 
-        export interface Metadata2 {
+        export interface UnionMember1 {
           mode: 'filter';
           values: Array<string>;
         }
@@ -539,7 +539,7 @@ export namespace AIGatewayGatewayAigConfigCreateResponse {
      * Requires customer-provided provider credentials and prevents fallback to Unified Billing.
      */
     byok_only?: boolean;
-    dlp?: Result.Dlp | Result.Dlp2;
+    dlp?: Result.UnionMember0 | Result.UnionMember1;
     guardrails?: Result.Guardrails | null;
     is_default?: boolean;
     log_classification?: boolean;
@@ -588,18 +588,18 @@ export namespace AIGatewayGatewayAigConfigCreateResponse {
   }
 
   export namespace Result {
-    export interface Dlp {
+    export interface UnionMember0 {
       action: 'BLOCK' | 'FLAG';
       enabled: boolean;
       profiles: Array<string>;
     }
 
-    export interface Dlp2 {
+    export interface UnionMember1 {
       enabled: boolean;
-      policies: Array<Dlp2.Policy>;
+      policies: Array<UnionMember1.Policy>;
     }
 
-    export namespace Dlp2 {
+    export namespace UnionMember1 {
       export interface Policy {
         action: 'FLAG' | 'BLOCK';
         check: Array<'REQUEST' | 'RESPONSE'>;
@@ -700,7 +700,7 @@ export namespace AIGatewayGatewayAigConfigCreateResponse {
          * @pattern ^[a-zA-Z0-9_-]+$
          */
         id?: string;
-        metadata?: Record<string, Rule.Metadata | Rule.Metadata2>;
+        metadata?: Record<string, Rule.UnionMember0 | Rule.UnionMember1>;
         model?: Rule.Model;
         provider?: Rule.Provider;
         /**
@@ -710,11 +710,11 @@ export namespace AIGatewayGatewayAigConfigCreateResponse {
       }
 
       export namespace Rule {
-        export interface Metadata {
+        export interface UnionMember0 {
           mode: 'partition';
         }
 
-        export interface Metadata2 {
+        export interface UnionMember1 {
           mode: 'filter';
           values: Array<string>;
         }
@@ -805,7 +805,7 @@ export namespace AIGatewayGatewayAigConfigDeleteResponse {
      * Requires customer-provided provider credentials and prevents fallback to Unified Billing.
      */
     byok_only?: boolean;
-    dlp?: Result.Dlp | Result.Dlp2;
+    dlp?: Result.UnionMember0 | Result.UnionMember1;
     guardrails?: Result.Guardrails | null;
     is_default?: boolean;
     log_classification?: boolean;
@@ -854,18 +854,18 @@ export namespace AIGatewayGatewayAigConfigDeleteResponse {
   }
 
   export namespace Result {
-    export interface Dlp {
+    export interface UnionMember0 {
       action: 'BLOCK' | 'FLAG';
       enabled: boolean;
       profiles: Array<string>;
     }
 
-    export interface Dlp2 {
+    export interface UnionMember1 {
       enabled: boolean;
-      policies: Array<Dlp2.Policy>;
+      policies: Array<UnionMember1.Policy>;
     }
 
-    export namespace Dlp2 {
+    export namespace UnionMember1 {
       export interface Policy {
         action: 'FLAG' | 'BLOCK';
         check: Array<'REQUEST' | 'RESPONSE'>;
@@ -966,7 +966,7 @@ export namespace AIGatewayGatewayAigConfigDeleteResponse {
          * @pattern ^[a-zA-Z0-9_-]+$
          */
         id?: string;
-        metadata?: Record<string, Rule.Metadata | Rule.Metadata2>;
+        metadata?: Record<string, Rule.UnionMember0 | Rule.UnionMember1>;
         model?: Rule.Model;
         provider?: Rule.Provider;
         /**
@@ -976,11 +976,11 @@ export namespace AIGatewayGatewayAigConfigDeleteResponse {
       }
 
       export namespace Rule {
-        export interface Metadata {
+        export interface UnionMember0 {
           mode: 'partition';
         }
 
-        export interface Metadata2 {
+        export interface UnionMember1 {
           mode: 'filter';
           values: Array<string>;
         }
@@ -1055,7 +1055,7 @@ export namespace AIGatewayGatewayAigConfigFetchResponse {
      * Requires customer-provided provider credentials and prevents fallback to Unified Billing.
      */
     byok_only?: boolean;
-    dlp?: Result.Dlp | Result.Dlp2;
+    dlp?: Result.UnionMember0 | Result.UnionMember1;
     guardrails?: Result.Guardrails | null;
     is_default?: boolean;
     log_classification?: boolean;
@@ -1104,18 +1104,18 @@ export namespace AIGatewayGatewayAigConfigFetchResponse {
   }
 
   export namespace Result {
-    export interface Dlp {
+    export interface UnionMember0 {
       action: 'BLOCK' | 'FLAG';
       enabled: boolean;
       profiles: Array<string>;
     }
 
-    export interface Dlp2 {
+    export interface UnionMember1 {
       enabled: boolean;
-      policies: Array<Dlp2.Policy>;
+      policies: Array<UnionMember1.Policy>;
     }
 
-    export namespace Dlp2 {
+    export namespace UnionMember1 {
       export interface Policy {
         action: 'FLAG' | 'BLOCK';
         check: Array<'REQUEST' | 'RESPONSE'>;
@@ -1216,7 +1216,7 @@ export namespace AIGatewayGatewayAigConfigFetchResponse {
          * @pattern ^[a-zA-Z0-9_-]+$
          */
         id?: string;
-        metadata?: Record<string, Rule.Metadata | Rule.Metadata2>;
+        metadata?: Record<string, Rule.UnionMember0 | Rule.UnionMember1>;
         model?: Rule.Model;
         provider?: Rule.Provider;
         /**
@@ -1226,11 +1226,11 @@ export namespace AIGatewayGatewayAigConfigFetchResponse {
       }
 
       export namespace Rule {
-        export interface Metadata {
+        export interface UnionMember0 {
           mode: 'partition';
         }
 
-        export interface Metadata2 {
+        export interface UnionMember1 {
           mode: 'filter';
           values: Array<string>;
         }
@@ -1289,7 +1289,9 @@ export interface AIGatewayGatewayAigConfigUpdateParams {
   /**
    * Body param
    */
-  dlp?: AIGatewayGatewayAigConfigUpdateParams.Dlp | AIGatewayGatewayAigConfigUpdateParams.Dlp2;
+  dlp?:
+    | AIGatewayGatewayAigConfigUpdateParams.UnionMember0
+    | AIGatewayGatewayAigConfigUpdateParams.UnionMember1;
   /**
    * Body param
    */
@@ -1377,18 +1379,18 @@ export interface AIGatewayGatewayAigConfigUpdateParams {
 }
 
 export namespace AIGatewayGatewayAigConfigUpdateParams {
-  export interface Dlp {
+  export interface UnionMember0 {
     action: 'BLOCK' | 'FLAG';
     enabled: boolean;
     profiles: Array<string>;
   }
 
-  export interface Dlp2 {
+  export interface UnionMember1 {
     enabled: boolean;
-    policies: Array<Dlp2.Policy>;
+    policies: Array<UnionMember1.Policy>;
   }
 
-  export namespace Dlp2 {
+  export namespace UnionMember1 {
     export interface Policy {
       action: 'FLAG' | 'BLOCK';
       check: Array<'REQUEST' | 'RESPONSE'>;
@@ -1489,7 +1491,7 @@ export namespace AIGatewayGatewayAigConfigUpdateParams {
        * @pattern ^[a-zA-Z0-9_-]+$
        */
       id?: string;
-      metadata?: Record<string, Rule.Metadata | Rule.Metadata2>;
+      metadata?: Record<string, Rule.UnionMember0 | Rule.UnionMember1>;
       model?: Rule.Model;
       provider?: Rule.Provider;
       /**
@@ -1499,11 +1501,11 @@ export namespace AIGatewayGatewayAigConfigUpdateParams {
     }
 
     export namespace Rule {
-      export interface Metadata {
+      export interface UnionMember0 {
         mode: 'partition';
       }
 
-      export interface Metadata2 {
+      export interface UnionMember1 {
         mode: 'filter';
         values: Array<string>;
       }
@@ -1573,7 +1575,7 @@ export namespace AIGatewayGatewayAigConfigUpdateResponse {
      * Requires customer-provided provider credentials and prevents fallback to Unified Billing.
      */
     byok_only?: boolean;
-    dlp?: Result.Dlp | Result.Dlp2;
+    dlp?: Result.UnionMember0 | Result.UnionMember1;
     guardrails?: Result.Guardrails | null;
     is_default?: boolean;
     log_classification?: boolean;
@@ -1622,18 +1624,18 @@ export namespace AIGatewayGatewayAigConfigUpdateResponse {
   }
 
   export namespace Result {
-    export interface Dlp {
+    export interface UnionMember0 {
       action: 'BLOCK' | 'FLAG';
       enabled: boolean;
       profiles: Array<string>;
     }
 
-    export interface Dlp2 {
+    export interface UnionMember1 {
       enabled: boolean;
-      policies: Array<Dlp2.Policy>;
+      policies: Array<UnionMember1.Policy>;
     }
 
-    export namespace Dlp2 {
+    export namespace UnionMember1 {
       export interface Policy {
         action: 'FLAG' | 'BLOCK';
         check: Array<'REQUEST' | 'RESPONSE'>;
@@ -1734,7 +1736,7 @@ export namespace AIGatewayGatewayAigConfigUpdateResponse {
          * @pattern ^[a-zA-Z0-9_-]+$
          */
         id?: string;
-        metadata?: Record<string, Rule.Metadata | Rule.Metadata2>;
+        metadata?: Record<string, Rule.UnionMember0 | Rule.UnionMember1>;
         model?: Rule.Model;
         provider?: Rule.Provider;
         /**
@@ -1744,11 +1746,11 @@ export namespace AIGatewayGatewayAigConfigUpdateResponse {
       }
 
       export namespace Rule {
-        export interface Metadata {
+        export interface UnionMember0 {
           mode: 'partition';
         }
 
-        export interface Metadata2 {
+        export interface UnionMember1 {
           mode: 'filter';
           values: Array<string>;
         }

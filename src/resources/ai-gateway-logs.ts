@@ -297,88 +297,109 @@ export interface AIGatewayLogAigConfigListParams {
   meta_info?: boolean;
   /**
    * Query param
+   * @deprecated
    */
   direction?: 'asc' | 'desc';
   /**
    * Query param
    * @format date-time
+   * @deprecated
    */
   start_date?: string;
   /**
    * Query param
    * @format date-time
+   * @deprecated
    */
   end_date?: string;
   /**
    * Query param
+   * @deprecated
    */
   min_cost?: number;
   /**
    * Query param
+   * @deprecated
    */
   max_cost?: number;
   /**
    * Query param
+   * @deprecated
    */
   min_tokens_in?: number;
   /**
    * Query param
+   * @deprecated
    */
   max_tokens_in?: number;
   /**
    * Query param
+   * @deprecated
    */
   min_tokens_out?: number;
   /**
    * Query param
+   * @deprecated
    */
   max_tokens_out?: number;
   /**
    * Query param
+   * @deprecated
    */
   min_total_tokens?: number;
   /**
    * Query param
+   * @deprecated
    */
   max_total_tokens?: number;
   /**
    * Query param
+   * @deprecated
    */
   min_duration?: number;
   /**
    * Query param
+   * @deprecated
    */
   max_duration?: number;
   /**
    * Query param
+   * @deprecated
    */
   feedback?: -1 | 0 | 1;
   /**
    * Query param
+   * @deprecated
    */
   success?: boolean;
   /**
    * Query param
+   * @deprecated
    */
   cached?: boolean;
   /**
    * Query param
+   * @deprecated
    */
   model?: string;
   /**
    * Query param
+   * @deprecated
    */
   model_type?: string;
   /**
    * Query param
+   * @deprecated
    */
   provider?: string;
   /**
    * Query param
+   * @deprecated
    */
   request_content_type?: string;
   /**
    * Query param
+   * @deprecated
    */
   response_content_type?: string;
 }
