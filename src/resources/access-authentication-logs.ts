@@ -87,6 +87,8 @@ export interface AccessAuthenticationLogListParams {
   /**
    * Deprecated. Accepted for backward compatibility but no longer applied
    * as a filter. Use `email` instead.
+   *
+   * @deprecated
    */
   user_id?: unknown;
   /**
@@ -137,6 +139,7 @@ export interface AccessAuthenticationLogListParams {
    * as a filter (the `user_id` parameter is itself deprecated).
    *
    * @default eq
+   * @deprecated
    */
   user_idOp?: 'eq' | 'neq';
   /**

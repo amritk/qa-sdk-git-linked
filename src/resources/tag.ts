@@ -632,15 +632,15 @@ export namespace TagListListResponse {
 
 export interface TagCreateParams {
   value: string;
-  activeDuration?: string | TagCreateParams.ActiveDuration;
-  actorCategory?: string | TagCreateParams.ActorCategory;
+  activeDuration?: string | TagCreateParams.ActiveDurationUnionMember1;
+  actorCategory?: string | TagCreateParams.ActorCategoryUnionMember1;
   aliasGroupNames?: Array<string>;
   aliasGroupNamesInternal?: Array<string>;
   /**
    * Structured aliases ({ value, confidence 1-10, tlp }). Public: returned to all accounts with per-entry TLP filtering (entries with tlp: purple are removed for non-CFONE accounts).
    */
   aliases?: Array<TagCreateParams.Alias>;
-  attributionOrganization?: string | TagCreateParams.AttributionOrganization;
+  attributionOrganization?: string | TagCreateParams.AttributionOrganizationUnionMember1;
   /**
    * Tag type (category) UUID. Optional — when present, `properties` is validated against this category's schema. When absent, the tag is typeless and properties are accepted free-form.
    */
@@ -668,15 +668,15 @@ export interface TagCreateParams {
   internalAliases?: Array<TagCreateParams.InternalAlias>;
   internalDescription?: string;
   lastSeen?: string;
-  motive?: string | TagCreateParams.Motive;
-  opsecLevel?: string | TagCreateParams.OpsecLevel;
-  originCountryISO?: string | TagCreateParams.OriginCountryIso;
-  priority?: number | TagCreateParams.Priority;
+  motive?: string | TagCreateParams.MotiveUnionMember1;
+  opsecLevel?: string | TagCreateParams.OpsecLevelUnionMember1;
+  originCountryISO?: string | TagCreateParams.OriginCountryIsoUnionMember1;
+  priority?: number | TagCreateParams.PriorityUnionMember1;
   /**
    * Structured metadata blob. Optional. When `categoryUuid` is given, validated against this category's schema on write. When typeless, accepted free-form. Use `{}` for a tag with no custom data.
    */
   properties?: Record<string, unknown>;
-  sophisticationLevel?: string | TagCreateParams.SophisticationLevel;
+  sophisticationLevel?: string | TagCreateParams.SophisticationLevelUnionMember1;
   /**
    * Tag-level TLP handling marking. Optional. Allowed values: red, amber, amber-strict, green, clear, purple, amber+strict.
    */
@@ -684,7 +684,7 @@ export interface TagCreateParams {
 }
 
 export namespace TagCreateParams {
-  export interface ActiveDuration {
+  export interface ActiveDurationUnionMember1 {
     value: string;
     /**
      * @minimum 1
@@ -694,7 +694,7 @@ export namespace TagCreateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict';
   }
 
-  export interface ActorCategory {
+  export interface ActorCategoryUnionMember1 {
     value: string;
     /**
      * @minimum 1
@@ -714,7 +714,7 @@ export namespace TagCreateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict' | null;
   }
 
-  export interface AttributionOrganization {
+  export interface AttributionOrganizationUnionMember1 {
     value: string;
     /**
      * @minimum 1
@@ -739,7 +739,7 @@ export namespace TagCreateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict' | null;
   }
 
-  export interface Motive {
+  export interface MotiveUnionMember1 {
     value: string;
     /**
      * @minimum 1
@@ -749,7 +749,7 @@ export namespace TagCreateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict';
   }
 
-  export interface OpsecLevel {
+  export interface OpsecLevelUnionMember1 {
     value: string;
     /**
      * @minimum 1
@@ -759,7 +759,7 @@ export namespace TagCreateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict';
   }
 
-  export interface OriginCountryIso {
+  export interface OriginCountryIsoUnionMember1 {
     value: string;
     /**
      * @minimum 1
@@ -769,7 +769,7 @@ export namespace TagCreateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict';
   }
 
-  export interface Priority {
+  export interface PriorityUnionMember1 {
     value: number;
     /**
      * @minimum 1
@@ -779,7 +779,7 @@ export namespace TagCreateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict';
   }
 
-  export interface SophisticationLevel {
+  export interface SophisticationLevelUnionMember1 {
     value: string;
     /**
      * @minimum 1
@@ -1098,11 +1098,11 @@ export interface TagPatchUpdateParams {
   /**
    * Body param
    */
-  activeDuration?: string | TagPatchUpdateParams.ActiveDuration;
+  activeDuration?: string | TagPatchUpdateParams.ActiveDurationUnionMember1;
   /**
    * Body param
    */
-  actorCategory?: string | TagPatchUpdateParams.ActorCategory;
+  actorCategory?: string | TagPatchUpdateParams.ActorCategoryUnionMember1;
   /**
    * Body param
    */
@@ -1118,7 +1118,7 @@ export interface TagPatchUpdateParams {
   /**
    * Body param
    */
-  attributionOrganization?: string | TagPatchUpdateParams.AttributionOrganization;
+  attributionOrganization?: string | TagPatchUpdateParams.AttributionOrganizationUnionMember1;
   /**
    * Body param: Tag type (category) UUID. When changed, existing `properties` are re-validated against the new category's schema (400 on mismatch). Set to null to unlink (typeless; properties stop being validated).
    */
@@ -1161,19 +1161,19 @@ export interface TagPatchUpdateParams {
   /**
    * Body param
    */
-  motive?: string | TagPatchUpdateParams.Motive;
+  motive?: string | TagPatchUpdateParams.MotiveUnionMember1;
   /**
    * Body param
    */
-  opsecLevel?: string | TagPatchUpdateParams.OpsecLevel;
+  opsecLevel?: string | TagPatchUpdateParams.OpsecLevelUnionMember1;
   /**
    * Body param
    */
-  originCountryISO?: string | TagPatchUpdateParams.OriginCountryIso;
+  originCountryISO?: string | TagPatchUpdateParams.OriginCountryIsoUnionMember1;
   /**
    * Body param
    */
-  priority?: number | TagPatchUpdateParams.Priority;
+  priority?: number | TagPatchUpdateParams.PriorityUnionMember1;
   /**
    * Body param: Custom field values blob. When omitted, the existing value is preserved. When provided, performs a shallow per-key merge over the stored value (unmentioned keys are retained). Setting an individual key to null deletes that key. Validation runs against the merged result, so a partial update may omit a schema-required key if the stored value supplies it.
    */
@@ -1181,7 +1181,7 @@ export interface TagPatchUpdateParams {
   /**
    * Body param
    */
-  sophisticationLevel?: string | TagPatchUpdateParams.SophisticationLevel;
+  sophisticationLevel?: string | TagPatchUpdateParams.SophisticationLevelUnionMember1;
   /**
    * Body param: Tag-level TLP marking. Omit to preserve existing. Cannot be cleared to null.
    */
@@ -1193,7 +1193,7 @@ export interface TagPatchUpdateParams {
 }
 
 export namespace TagPatchUpdateParams {
-  export interface ActiveDuration {
+  export interface ActiveDurationUnionMember1 {
     value: string;
     /**
      * @minimum 1
@@ -1203,7 +1203,7 @@ export namespace TagPatchUpdateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict';
   }
 
-  export interface ActorCategory {
+  export interface ActorCategoryUnionMember1 {
     value: string;
     /**
      * @minimum 1
@@ -1223,7 +1223,7 @@ export namespace TagPatchUpdateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict' | null;
   }
 
-  export interface AttributionOrganization {
+  export interface AttributionOrganizationUnionMember1 {
     value: string;
     /**
      * @minimum 1
@@ -1248,7 +1248,7 @@ export namespace TagPatchUpdateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict' | null;
   }
 
-  export interface Motive {
+  export interface MotiveUnionMember1 {
     value: string;
     /**
      * @minimum 1
@@ -1258,7 +1258,7 @@ export namespace TagPatchUpdateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict';
   }
 
-  export interface OpsecLevel {
+  export interface OpsecLevelUnionMember1 {
     value: string;
     /**
      * @minimum 1
@@ -1268,7 +1268,7 @@ export namespace TagPatchUpdateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict';
   }
 
-  export interface OriginCountryIso {
+  export interface OriginCountryIsoUnionMember1 {
     value: string;
     /**
      * @minimum 1
@@ -1278,7 +1278,7 @@ export namespace TagPatchUpdateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict';
   }
 
-  export interface Priority {
+  export interface PriorityUnionMember1 {
     value: number;
     /**
      * @minimum 1
@@ -1288,7 +1288,7 @@ export namespace TagPatchUpdateParams {
     tlp?: 'red' | 'amber' | 'amber-strict' | 'green' | 'clear' | 'purple' | 'amber+strict';
   }
 
-  export interface SophisticationLevel {
+  export interface SophisticationLevelUnionMember1 {
     value: string;
     /**
      * @minimum 1

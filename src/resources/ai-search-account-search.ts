@@ -196,12 +196,19 @@ export namespace AISearchAccountSearchNamespaceMultiInstanceChatCompletionParams
   }
 
   export interface Message {
-    content: string | Array<Message.Content | Message.Content2 | Message.Content3> | null;
+    content:
+      | string
+      | Array<
+          | Message.UnionMember1UnionMember0
+          | Message.UnionMember1UnionMember1
+          | Message.UnionMember1UnionMember2
+        >
+      | null;
     role: 'system' | 'developer' | 'user' | 'assistant' | 'tool';
   }
 
   export namespace Message {
-    export interface Content {
+    export interface UnionMember1UnionMember0 {
       /**
        * @minLength 1
        */
@@ -209,12 +216,12 @@ export namespace AISearchAccountSearchNamespaceMultiInstanceChatCompletionParams
       type: 'text';
     }
 
-    export interface Content2 {
-      image_url: Content2.ImageURL;
+    export interface UnionMember1UnionMember1 {
+      image_url: UnionMember1UnionMember1.ImageURL;
       type: 'image_url';
     }
 
-    export namespace Content2 {
+    export namespace UnionMember1UnionMember1 {
       export interface ImageURL {
         /**
          * @minLength 1
@@ -224,12 +231,12 @@ export namespace AISearchAccountSearchNamespaceMultiInstanceChatCompletionParams
       }
     }
 
-    export interface Content3 {
-      file: Content3.File;
+    export interface UnionMember1UnionMember2 {
+      file: UnionMember1UnionMember2.File;
       type: 'file';
     }
 
-    export namespace Content3 {
+    export namespace UnionMember1UnionMember2 {
       export interface File {
         /**
          * @minLength 1
@@ -265,13 +272,20 @@ export namespace AISearchAccountSearchNamespaceMultiInstanceChatCompletionRespon
 
   export namespace Choice {
     export interface Message {
-      content: string | Array<Message.Content | Message.Content2 | Message.Content3> | null;
+      content:
+        | string
+        | Array<
+            | Message.UnionMember1UnionMember0
+            | Message.UnionMember1UnionMember1
+            | Message.UnionMember1UnionMember2
+          >
+        | null;
       role: 'system' | 'developer' | 'user' | 'assistant' | 'tool';
       [k: string]: unknown;
     }
 
     export namespace Message {
-      export interface Content {
+      export interface UnionMember1UnionMember0 {
         /**
          * @minLength 1
          */
@@ -279,12 +293,12 @@ export namespace AISearchAccountSearchNamespaceMultiInstanceChatCompletionRespon
         type: 'text';
       }
 
-      export interface Content2 {
-        image_url: Content2.ImageURL;
+      export interface UnionMember1UnionMember1 {
+        image_url: UnionMember1UnionMember1.ImageURL;
         type: 'image_url';
       }
 
-      export namespace Content2 {
+      export namespace UnionMember1UnionMember1 {
         export interface ImageURL {
           /**
            * @minLength 1
@@ -294,12 +308,12 @@ export namespace AISearchAccountSearchNamespaceMultiInstanceChatCompletionRespon
         }
       }
 
-      export interface Content3 {
-        file: Content3.File;
+      export interface UnionMember1UnionMember2 {
+        file: UnionMember1UnionMember2.File;
         type: 'file';
       }
 
-      export namespace Content3 {
+      export namespace UnionMember1UnionMember2 {
         export interface File {
           /**
            * @minLength 1
@@ -482,12 +496,19 @@ export namespace AISearchAccountSearchSearchParams {
   }
 
   export interface Message {
-    content: string | Array<Message.Content | Message.Content2 | Message.Content3> | null;
+    content:
+      | string
+      | Array<
+          | Message.UnionMember1UnionMember0
+          | Message.UnionMember1UnionMember1
+          | Message.UnionMember1UnionMember2
+        >
+      | null;
     role: 'system' | 'developer' | 'user' | 'assistant' | 'tool';
   }
 
   export namespace Message {
-    export interface Content {
+    export interface UnionMember1UnionMember0 {
       /**
        * @minLength 1
        */
@@ -495,12 +516,12 @@ export namespace AISearchAccountSearchSearchParams {
       type: 'text';
     }
 
-    export interface Content2 {
-      image_url: Content2.ImageURL;
+    export interface UnionMember1UnionMember1 {
+      image_url: UnionMember1UnionMember1.ImageURL;
       type: 'image_url';
     }
 
-    export namespace Content2 {
+    export namespace UnionMember1UnionMember1 {
       export interface ImageURL {
         /**
          * @minLength 1
@@ -510,12 +531,12 @@ export namespace AISearchAccountSearchSearchParams {
       }
     }
 
-    export interface Content3 {
-      file: Content3.File;
+    export interface UnionMember1UnionMember2 {
+      file: UnionMember1UnionMember2.File;
       type: 'file';
     }
 
-    export namespace Content3 {
+    export namespace UnionMember1UnionMember2 {
       export interface File {
         /**
          * @minLength 1

@@ -610,34 +610,39 @@ export namespace ImageListFlowsGetResponse {
     /**
      * @maxItems 10
      */
-    flows: Array<Result.Flow | Result.Flow2>;
+    flows: Array<Result.UnionMember0 | Result.UnionMember1>;
     version: 2;
     etag?: string;
   }
 
   export namespace Result {
-    export interface Flow {
+    export interface UnionMember0 {
       enabled: boolean;
       provider: 'fastly';
       type: 'provider';
       version: number;
     }
 
-    export interface Flow2 {
+    export interface UnionMember1 {
       enabled: boolean;
       name: string;
-      transformations: Array<Flow2.Transformation>;
-      trigger: Flow2.Trigger | Flow2.Trigger2 | Flow2.Trigger3 | Flow2.Trigger4 | Flow2.Trigger5;
+      transformations: Array<UnionMember1.Transformation>;
+      trigger:
+        | UnionMember1.UnionMember0
+        | UnionMember1.UnionMember1
+        | UnionMember1.UnionMember2
+        | UnionMember1.UnionMember3
+        | UnionMember1.UnionMember4;
       type: 'custom';
     }
 
-    export namespace Flow2 {
+    export namespace UnionMember1 {
       export interface Transformation {
         key: string;
         value: string;
       }
 
-      export interface Trigger {
+      export interface UnionMember0 {
         /**
          * @minItems 1
          */
@@ -645,7 +650,7 @@ export namespace ImageListFlowsGetResponse {
         type: 'and';
       }
 
-      export interface Trigger2 {
+      export interface UnionMember1 {
         /**
          * @minItems 1
          */
@@ -653,22 +658,22 @@ export namespace ImageListFlowsGetResponse {
         type: 'or';
       }
 
-      export interface Trigger3 {
+      export interface UnionMember2 {
         paths: Array<string>;
         type: 'path';
       }
 
-      export interface Trigger4 {
+      export interface UnionMember3 {
         extensions: Array<string>;
         type: 'extension';
       }
 
-      export interface Trigger5 {
-        params: Array<Trigger5.Param>;
+      export interface UnionMember4 {
+        params: Array<UnionMember4.Param>;
         type: 'query-param';
       }
 
-      export namespace Trigger5 {
+      export namespace UnionMember4 {
         export interface Param {
           key: string;
           value: string;
@@ -691,7 +696,7 @@ export interface ImagePutFlowsUpdateParams {
    * Body param
    * @maxItems 10
    */
-  flows: Array<ImagePutFlowsUpdateParams.Flow | ImagePutFlowsUpdateParams.Flow2>;
+  flows: Array<ImagePutFlowsUpdateParams.UnionMember0 | ImagePutFlowsUpdateParams.UnionMember1>;
   /**
    * Body param
    */
@@ -699,28 +704,33 @@ export interface ImagePutFlowsUpdateParams {
 }
 
 export namespace ImagePutFlowsUpdateParams {
-  export interface Flow {
+  export interface UnionMember0 {
     enabled: boolean;
     provider: 'fastly';
     type: 'provider';
     version: number;
   }
 
-  export interface Flow2 {
+  export interface UnionMember1 {
     enabled: boolean;
     name: string;
-    transformations: Array<Flow2.Transformation>;
-    trigger: Flow2.Trigger | Flow2.Trigger2 | Flow2.Trigger3 | Flow2.Trigger4 | Flow2.Trigger5;
+    transformations: Array<UnionMember1.Transformation>;
+    trigger:
+      | UnionMember1.UnionMember0
+      | UnionMember1.UnionMember1
+      | UnionMember1.UnionMember2
+      | UnionMember1.UnionMember3
+      | UnionMember1.UnionMember4;
     type: 'custom';
   }
 
-  export namespace Flow2 {
+  export namespace UnionMember1 {
     export interface Transformation {
       key: string;
       value: string;
     }
 
-    export interface Trigger {
+    export interface UnionMember0 {
       /**
        * @minItems 1
        */
@@ -728,7 +738,7 @@ export namespace ImagePutFlowsUpdateParams {
       type: 'and';
     }
 
-    export interface Trigger2 {
+    export interface UnionMember1 {
       /**
        * @minItems 1
        */
@@ -736,22 +746,22 @@ export namespace ImagePutFlowsUpdateParams {
       type: 'or';
     }
 
-    export interface Trigger3 {
+    export interface UnionMember2 {
       paths: Array<string>;
       type: 'path';
     }
 
-    export interface Trigger4 {
+    export interface UnionMember3 {
       extensions: Array<string>;
       type: 'extension';
     }
 
-    export interface Trigger5 {
-      params: Array<Trigger5.Param>;
+    export interface UnionMember4 {
+      params: Array<UnionMember4.Param>;
       type: 'query-param';
     }
 
-    export namespace Trigger5 {
+    export namespace UnionMember4 {
       export interface Param {
         key: string;
         value: string;
@@ -770,34 +780,39 @@ export namespace ImagePutFlowsUpdateResponse {
     /**
      * @maxItems 10
      */
-    flows: Array<Result.Flow | Result.Flow2>;
+    flows: Array<Result.UnionMember0 | Result.UnionMember1>;
     version: 2;
     etag?: string;
   }
 
   export namespace Result {
-    export interface Flow {
+    export interface UnionMember0 {
       enabled: boolean;
       provider: 'fastly';
       type: 'provider';
       version: number;
     }
 
-    export interface Flow2 {
+    export interface UnionMember1 {
       enabled: boolean;
       name: string;
-      transformations: Array<Flow2.Transformation>;
-      trigger: Flow2.Trigger | Flow2.Trigger2 | Flow2.Trigger3 | Flow2.Trigger4 | Flow2.Trigger5;
+      transformations: Array<UnionMember1.Transformation>;
+      trigger:
+        | UnionMember1.UnionMember0
+        | UnionMember1.UnionMember1
+        | UnionMember1.UnionMember2
+        | UnionMember1.UnionMember3
+        | UnionMember1.UnionMember4;
       type: 'custom';
     }
 
-    export namespace Flow2 {
+    export namespace UnionMember1 {
       export interface Transformation {
         key: string;
         value: string;
       }
 
-      export interface Trigger {
+      export interface UnionMember0 {
         /**
          * @minItems 1
          */
@@ -805,7 +820,7 @@ export namespace ImagePutFlowsUpdateResponse {
         type: 'and';
       }
 
-      export interface Trigger2 {
+      export interface UnionMember1 {
         /**
          * @minItems 1
          */
@@ -813,22 +828,22 @@ export namespace ImagePutFlowsUpdateResponse {
         type: 'or';
       }
 
-      export interface Trigger3 {
+      export interface UnionMember2 {
         paths: Array<string>;
         type: 'path';
       }
 
-      export interface Trigger4 {
+      export interface UnionMember3 {
         extensions: Array<string>;
         type: 'extension';
       }
 
-      export interface Trigger5 {
-        params: Array<Trigger5.Param>;
+      export interface UnionMember4 {
+        params: Array<UnionMember4.Param>;
         type: 'query-param';
       }
 
-      export namespace Trigger5 {
+      export namespace UnionMember4 {
         export interface Param {
           key: string;
           value: string;

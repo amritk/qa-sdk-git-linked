@@ -502,7 +502,7 @@ export namespace IndicatorPostCreateBulkParams {
      */
     autoCreateType?: boolean;
     relatedEvents?: Array<Indicator.RelatedEvent>;
-    tags?: Array<string | Indicator.Tag>;
+    tags?: Array<string | Indicator.UnionMember1>;
     /**
      * Traffic Light Protocol designation. Case-insensitive on input, stored and returned as UPPERCASE. Allowed values: clear, green, amber, amber-strict, red, purple.
      */
@@ -515,7 +515,7 @@ export namespace IndicatorPostCreateBulkParams {
       eventId: string;
     }
 
-    export interface Tag {
+    export interface UnionMember1 {
       value: string;
       categoryName?: string;
     }
@@ -544,7 +544,7 @@ export interface IndicatorCreateParams {
   /**
    * Body param
    */
-  tags?: Array<string | IndicatorCreateParams.Tag>;
+  tags?: Array<string | IndicatorCreateParams.UnionMember1>;
   /**
    * Body param: Traffic Light Protocol designation. Case-insensitive on input, stored and returned as UPPERCASE. Allowed values: clear, green, amber, amber-strict, red, purple.
    */
@@ -561,7 +561,7 @@ export namespace IndicatorCreateParams {
     eventId: string;
   }
 
-  export interface Tag {
+  export interface UnionMember1 {
     value: string;
     categoryName?: string;
   }
@@ -713,7 +713,7 @@ export interface IndicatorPatchUpdateParams {
   /**
    * Body param
    */
-  tags?: Array<string | IndicatorPatchUpdateParams.Tag>;
+  tags?: Array<string | IndicatorPatchUpdateParams.UnionMember1>;
   /**
    * Body param: Traffic Light Protocol designation. Case-insensitive on input, stored and returned as UPPERCASE. Allowed values: clear, green, amber, amber-strict, red, purple.
    */
@@ -730,7 +730,7 @@ export namespace IndicatorPatchUpdateParams {
     eventId: string;
   }
 
-  export interface Tag {
+  export interface UnionMember1 {
     value: string;
     categoryName?: string;
   }

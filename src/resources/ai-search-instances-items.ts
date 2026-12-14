@@ -448,11 +448,11 @@ export namespace AISearchInstancesItemNamespaceUploadResponse {
     /**
      * @maxItems 10
      */
-    warnings?: Array<Result.Warning | Result.Warning2>;
+    warnings?: Array<Result.UnionMember0 | Result.UnionMember1>;
   }
 
   export namespace Result {
-    export interface Warning {
+    export interface UnionMember0 {
       code: 'custom_metadata_value_not_indexed';
       expected_type: 'text' | 'number' | 'boolean' | 'datetime';
       /**
@@ -461,7 +461,7 @@ export namespace AISearchInstancesItemNamespaceUploadResponse {
       field: string;
     }
 
-    export interface Warning2 {
+    export interface UnionMember1 {
       code: 'custom_metadata_field_not_filterable';
       /**
        * @maxLength 512

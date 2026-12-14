@@ -1,11 +1,11 @@
 ---
-name: under-gate-multi-section-typescript-sdk
-description: "TypeScript SDK for Under Gate Multi Section API. Use when writing TypeScript code that calls Under Gate Multi Section API with the @qa-switch-test/under-gate-multi-section package: installing it, constructing and authenticating the client, and calling API operations."
+name: under-gate-multi-section-qa-typescript-sdk
+description: "TypeScript SDK for Under Gate Multi Section QA API. Use when writing TypeScript code that calls Under Gate Multi Section QA API with the @qa-switch-test/under-gate-multi-section package: installing it, constructing and authenticating the client, and calling API operations."
 ---
 
-# Under Gate Multi Section TypeScript SDK
+# Under Gate Multi Section QA TypeScript SDK
 
-Generated TypeScript client for Under Gate Multi Section API, published as `@qa-switch-test/under-gate-multi-section`. Use the generated client instead of hand-writing HTTP requests.
+Generated TypeScript client for Under Gate Multi Section QA API, published as `@qa-switch-test/under-gate-multi-section`. Use the generated client instead of hand-writing HTTP requests.
 
 ## Install
 
@@ -16,17 +16,17 @@ npm install @qa-switch-test/under-gate-multi-section
 ## Client setup and authentication
 
 ```ts
-import UnderGateMultiSection from '@qa-switch-test/under-gate-multi-section';
+import UnderGateMultiSectionQa from '@qa-switch-test/under-gate-multi-section';
 
-const client = new UnderGateMultiSection();
+const client = new UnderGateMultiSectionQa();
 ```
 
 ## Calling operations
 
 ```ts
-import UnderGateMultiSection from '@qa-switch-test/under-gate-multi-section';
+import UnderGateMultiSectionQa from '@qa-switch-test/under-gate-multi-section';
 
-const client = new UnderGateMultiSection();
+const client = new UnderGateMultiSectionQa();
 
 const response = await client.accounts.list({
   page: 1,
@@ -81,8 +81,9 @@ try {
 ## Requirements
 
 - Node.js 20+, a modern browser, or any runtime with `fetch` support
+- TypeScript 5.8+ for type checking, with `moduleResolution` set to `node16` or `nodenext` (from CommonJS or ES modules) or `bundler`
 
 ## Reference files
 
-- [README.md](./README.md) — full feature tour: client options, request options, retries and timeouts, logging.
+- [README.md](./README.md) — full feature tour: client options, request options, retries and timeouts, file uploads, raw responses, undocumented requests, logging.
 - [api.md](./api.md) — complete catalogue of every operation with request and response types.
