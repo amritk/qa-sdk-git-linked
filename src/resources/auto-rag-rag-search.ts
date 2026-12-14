@@ -78,7 +78,9 @@ export interface AutoRagRagSearchAutoragConfigAIParams {
   /**
    * Body param
    */
-  filters?: AutoRagRagSearchAutoragConfigAIParams.Filters | AutoRagRagSearchAutoragConfigAIParams.Filters2;
+  filters?:
+    | AutoRagRagSearchAutoragConfigAIParams.UnionMember0
+    | AutoRagRagSearchAutoragConfigAIParams.UnionMember1;
   /**
    * Body param
    * @default 10
@@ -146,18 +148,18 @@ export interface AutoRagRagSearchAutoragConfigAIParams {
 }
 
 export namespace AutoRagRagSearchAutoragConfigAIParams {
-  export interface Filters {
+  export interface UnionMember0 {
     key: string;
     type: 'eq' | 'ne' | 'gt' | 'gte' | 'lt' | 'lte';
     value: string | number | boolean;
   }
 
-  export interface Filters2 {
-    filters: Array<Filters2.Filter>;
+  export interface UnionMember1 {
+    filters: Array<UnionMember1.Filter>;
     type: 'and' | 'or';
   }
 
-  export namespace Filters2 {
+  export namespace UnionMember1 {
     export interface Filter {
       key: string;
       type: 'eq' | 'ne' | 'gt' | 'gte' | 'lt' | 'lte';
@@ -228,7 +230,7 @@ export interface AutoRagRagSearchSearchParams {
   /**
    * Body param
    */
-  filters?: AutoRagRagSearchSearchParams.Filters | AutoRagRagSearchSearchParams.Filters2;
+  filters?: AutoRagRagSearchSearchParams.UnionMember0 | AutoRagRagSearchSearchParams.UnionMember1;
   /**
    * Body param
    * @default 10
@@ -257,18 +259,18 @@ export interface AutoRagRagSearchSearchParams {
 }
 
 export namespace AutoRagRagSearchSearchParams {
-  export interface Filters {
+  export interface UnionMember0 {
     key: string;
     type: 'eq' | 'ne' | 'gt' | 'gte' | 'lt' | 'lte';
     value: string | number | boolean;
   }
 
-  export interface Filters2 {
-    filters: Array<Filters2.Filter>;
+  export interface UnionMember1 {
+    filters: Array<UnionMember1.Filter>;
     type: 'and' | 'or';
   }
 
-  export namespace Filters2 {
+  export namespace UnionMember1 {
     export interface Filter {
       key: string;
       type: 'eq' | 'ne' | 'gt' | 'gte' | 'lt' | 'lte';

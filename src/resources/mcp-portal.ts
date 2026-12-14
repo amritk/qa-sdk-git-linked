@@ -1011,6 +1011,7 @@ export interface McpPortalAPIUpdateParams {
   account_id: string;
   /**
    * Body param: Deprecated: use `code_mode` for new integrations. `true` maps to any non-off Code Mode policy; `false` maps to `code_mode: off`. If both fields are sent, they must be consistent or the request returns a 400.
+   * @deprecated
    */
   allow_code_mode?: boolean;
   /**

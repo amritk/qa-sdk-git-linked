@@ -516,7 +516,7 @@ export interface ArtifactNamespacesListResponse {
   messages: Array<ArtifactNamespacesListResponse.Message>;
   result: Array<ArtifactNamespacesListResponse.Result>;
   success: true;
-  result_info?: ArtifactNamespacesListResponse.ResultInfo | ArtifactNamespacesListResponse.ResultInfo2;
+  result_info?: ArtifactNamespacesListResponse.UnionMember0 | ArtifactNamespacesListResponse.UnionMember1;
 }
 
 export namespace ArtifactNamespacesListResponse {
@@ -580,7 +580,7 @@ export namespace ArtifactNamespacesListResponse {
     updated_at: string;
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -594,7 +594,7 @@ export namespace ArtifactNamespacesListResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -635,7 +635,7 @@ export interface ArtifactNamespacesGetResponse {
   messages: Array<ArtifactNamespacesGetResponse.Message>;
   result: ArtifactNamespacesGetResponse.Result;
   success: true;
-  result_info?: ArtifactNamespacesGetResponse.ResultInfo | ArtifactNamespacesGetResponse.ResultInfo2;
+  result_info?: ArtifactNamespacesGetResponse.UnionMember0 | ArtifactNamespacesGetResponse.UnionMember1;
 }
 
 export namespace ArtifactNamespacesGetResponse {
@@ -699,7 +699,7 @@ export namespace ArtifactNamespacesGetResponse {
     updated_at: string;
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -713,7 +713,7 @@ export namespace ArtifactNamespacesGetResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -779,7 +779,7 @@ export interface ArtifactReposListResponse {
   messages: Array<ArtifactReposListResponse.Message>;
   result: Array<ArtifactReposListResponse.Result>;
   success: true;
-  result_info?: ArtifactReposListResponse.ResultInfo | ArtifactReposListResponse.ResultInfo2;
+  result_info?: ArtifactReposListResponse.UnionMember0 | ArtifactReposListResponse.UnionMember1;
 }
 
 export namespace ArtifactReposListResponse {
@@ -851,7 +851,7 @@ export namespace ArtifactReposListResponse {
     updated_at: string;
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -865,7 +865,7 @@ export namespace ArtifactReposListResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -927,7 +927,7 @@ export interface ArtifactReposCreateResponse {
   messages: Array<ArtifactReposCreateResponse.Message>;
   result: ArtifactReposCreateResponse.Result;
   success: true;
-  result_info?: ArtifactReposCreateResponse.ResultInfo | ArtifactReposCreateResponse.ResultInfo2;
+  result_info?: ArtifactReposCreateResponse.UnionMember0 | ArtifactReposCreateResponse.UnionMember1;
 }
 
 export namespace ArtifactReposCreateResponse {
@@ -980,7 +980,7 @@ export namespace ArtifactReposCreateResponse {
     token: string;
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -994,7 +994,7 @@ export namespace ArtifactReposCreateResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -1040,7 +1040,7 @@ export interface ArtifactReposDeleteResponse {
   messages: Array<ArtifactReposDeleteResponse.Message>;
   result: ArtifactReposDeleteResponse.Result;
   success: true;
-  result_info?: ArtifactReposDeleteResponse.ResultInfo | ArtifactReposDeleteResponse.ResultInfo2;
+  result_info?: ArtifactReposDeleteResponse.UnionMember0 | ArtifactReposDeleteResponse.UnionMember1;
 }
 
 export namespace ArtifactReposDeleteResponse {
@@ -1088,7 +1088,7 @@ export namespace ArtifactReposDeleteResponse {
     id: string;
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -1102,7 +1102,7 @@ export namespace ArtifactReposDeleteResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -1148,7 +1148,7 @@ export interface ArtifactReposGetResponse {
   messages: Array<ArtifactReposGetResponse.Message>;
   result: ArtifactReposGetResponse.Result;
   success: true;
-  result_info?: ArtifactReposGetResponse.ResultInfo | ArtifactReposGetResponse.ResultInfo2;
+  result_info?: ArtifactReposGetResponse.UnionMember0 | ArtifactReposGetResponse.UnionMember1;
 }
 
 export namespace ArtifactReposGetResponse {
@@ -1220,7 +1220,7 @@ export namespace ArtifactReposGetResponse {
     updated_at: string;
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -1234,7 +1234,7 @@ export namespace ArtifactReposGetResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -1302,7 +1302,7 @@ export interface ArtifactReposCommitGetResponse {
   messages: Array<ArtifactReposCommitGetResponse.Message>;
   result: ArtifactReposCommitGetResponse.Result;
   success: true;
-  result_info?: ArtifactReposCommitGetResponse.ResultInfo | ArtifactReposCommitGetResponse.ResultInfo2;
+  result_info?: ArtifactReposCommitGetResponse.UnionMember0 | ArtifactReposCommitGetResponse.UnionMember1;
 }
 
 export namespace ArtifactReposCommitGetResponse {
@@ -1383,7 +1383,7 @@ export namespace ArtifactReposCommitGetResponse {
     }
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -1397,7 +1397,7 @@ export namespace ArtifactReposCommitGetResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -1483,7 +1483,7 @@ export interface ArtifactReposForkResponse {
   messages: Array<ArtifactReposForkResponse.Message>;
   result: ArtifactReposForkResponse.Result;
   success: true;
-  result_info?: ArtifactReposForkResponse.ResultInfo | ArtifactReposForkResponse.ResultInfo2;
+  result_info?: ArtifactReposForkResponse.UnionMember0 | ArtifactReposForkResponse.UnionMember1;
 }
 
 export namespace ArtifactReposForkResponse {
@@ -1541,7 +1541,7 @@ export namespace ArtifactReposForkResponse {
     token: string;
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -1555,7 +1555,7 @@ export namespace ArtifactReposForkResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -1623,7 +1623,7 @@ export interface ArtifactReposImportResponse {
   messages: Array<ArtifactReposImportResponse.Message>;
   result: ArtifactReposImportResponse.Result;
   success: true;
-  result_info?: ArtifactReposImportResponse.ResultInfo | ArtifactReposImportResponse.ResultInfo2;
+  result_info?: ArtifactReposImportResponse.UnionMember0 | ArtifactReposImportResponse.UnionMember1;
 }
 
 export namespace ArtifactReposImportResponse {
@@ -1676,7 +1676,7 @@ export namespace ArtifactReposImportResponse {
     token: string;
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -1690,7 +1690,7 @@ export namespace ArtifactReposImportResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -1752,7 +1752,7 @@ export interface ArtifactReposLogGetResponse {
   messages: Array<ArtifactReposLogGetResponse.Message>;
   result: Array<ArtifactReposLogGetResponse.Result>;
   success: true;
-  result_info?: ArtifactReposLogGetResponse.ResultInfo | ArtifactReposLogGetResponse.ResultInfo2;
+  result_info?: ArtifactReposLogGetResponse.UnionMember0 | ArtifactReposLogGetResponse.UnionMember1;
 }
 
 export namespace ArtifactReposLogGetResponse {
@@ -1833,7 +1833,7 @@ export namespace ArtifactReposLogGetResponse {
     }
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -1847,7 +1847,7 @@ export namespace ArtifactReposLogGetResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -1935,7 +1935,7 @@ export interface ArtifactRepoTokensListResponse {
   messages: Array<ArtifactRepoTokensListResponse.Message>;
   result: Array<ArtifactRepoTokensListResponse.Result>;
   success: true;
-  result_info?: ArtifactRepoTokensListResponse.ResultInfo | ArtifactRepoTokensListResponse.ResultInfo2;
+  result_info?: ArtifactRepoTokensListResponse.UnionMember0 | ArtifactRepoTokensListResponse.UnionMember1;
 }
 
 export namespace ArtifactRepoTokensListResponse {
@@ -1995,7 +1995,7 @@ export namespace ArtifactRepoTokensListResponse {
     state: 'active' | 'expired' | 'revoked';
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -2009,7 +2009,7 @@ export namespace ArtifactRepoTokensListResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -2060,7 +2060,7 @@ export interface ArtifactReposTreeGetResponse {
   messages: Array<ArtifactReposTreeGetResponse.Message>;
   result: Array<ArtifactReposTreeGetResponse.Result>;
   success: true;
-  result_info?: ArtifactReposTreeGetResponse.ResultInfo | ArtifactReposTreeGetResponse.ResultInfo2;
+  result_info?: ArtifactReposTreeGetResponse.UnionMember0 | ArtifactReposTreeGetResponse.UnionMember1;
 }
 
 export namespace ArtifactReposTreeGetResponse {
@@ -2114,7 +2114,7 @@ export namespace ArtifactReposTreeGetResponse {
     type: 'tree' | 'blob' | 'symlink' | 'gitlink' | 'exec';
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -2128,7 +2128,7 @@ export namespace ArtifactReposTreeGetResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -2184,7 +2184,7 @@ export interface ArtifactTokensCreateResponse {
   messages: Array<ArtifactTokensCreateResponse.Message>;
   result: ArtifactTokensCreateResponse.Result;
   success: true;
-  result_info?: ArtifactTokensCreateResponse.ResultInfo | ArtifactTokensCreateResponse.ResultInfo2;
+  result_info?: ArtifactTokensCreateResponse.UnionMember0 | ArtifactTokensCreateResponse.UnionMember1;
 }
 
 export namespace ArtifactTokensCreateResponse {
@@ -2239,7 +2239,7 @@ export namespace ArtifactTokensCreateResponse {
     scope: 'read' | 'write';
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -2253,7 +2253,7 @@ export namespace ArtifactTokensCreateResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -2299,7 +2299,7 @@ export interface ArtifactTokensRevokeResponse {
   messages: Array<ArtifactTokensRevokeResponse.Message>;
   result: ArtifactTokensRevokeResponse.Result;
   success: true;
-  result_info?: ArtifactTokensRevokeResponse.ResultInfo | ArtifactTokensRevokeResponse.ResultInfo2;
+  result_info?: ArtifactTokensRevokeResponse.UnionMember0 | ArtifactTokensRevokeResponse.UnionMember1;
 }
 
 export namespace ArtifactTokensRevokeResponse {
@@ -2347,7 +2347,7 @@ export namespace ArtifactTokensRevokeResponse {
     id: string;
   }
 
-  export interface ResultInfo {
+  export interface UnionMember0 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991
@@ -2361,7 +2361,7 @@ export namespace ArtifactTokensRevokeResponse {
     per_page: number;
   }
 
-  export interface ResultInfo2 {
+  export interface UnionMember1 {
     /**
      * @minimum -9007199254740991
      * @maximum 9007199254740991

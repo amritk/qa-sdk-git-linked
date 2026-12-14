@@ -59,7 +59,7 @@ export abstract class BrapiRetrieveDevtoolsPageWSBase<
   url!: URL;
   socket!: TSocket;
 
-  protected _client: UnderGateMultiSectionQa;
+  #client: UnderGateMultiSectionQa;
   protected _parameters: BrapiRetrieveDevtoolsPageWSParameters | null | undefined;
   private _reconnectOptions: BrapiRetrieveDevtoolsPageWSReconnectOptions | null;
   private _sendQueue: SendQueue<unknown>;
@@ -86,14 +86,14 @@ export abstract class BrapiRetrieveDevtoolsPageWSBase<
     options?: BrapiRetrieveDevtoolsPageWSBaseOptions | undefined,
   ) {
     super();
-    this._client = client;
+    this.#client = client;
     this._parameters = parameters ?? undefined;
     this._reconnectOptions = options?.reconnect ?? null;
     this._sendQueue = new SendQueue<unknown>(options?.maxQueueSize);
   }
 
   protected _connectInitial(): void {
-    this.url = buildURL(this._client, this._parameters ?? {});
+    this.url = buildURL(this.#client, this._parameters ?? {});
     this.socket = this._connect();
   }
 
@@ -241,7 +241,7 @@ export abstract class BrapiRetrieveDevtoolsPageWSBase<
   }
 
   private _connect(): TSocket {
-    this.url = buildURL(this._client, this._parameters ?? {});
+    this.url = buildURL(this.#client, this._parameters ?? {});
     const socket = this._createSocket(this.url, this._authHeaders());
     socket.on('message', (data: string | ArrayBuffer | ArrayBufferView, isBinary: boolean) => {
       if (isBinary) {
@@ -422,7 +422,7 @@ export abstract class BrapiRetrieveDevtoolsPageWSBase<
   }
 
   protected _authHeaders(): Record<string, string> {
-    return { ...this._client.webSocketAuthHeaders(), ...parameterHeaders(this._parameters ?? {}) };
+    return { ...this.#client.webSocketAuthHeaders(), ...parameterHeaders(this._parameters ?? {}) };
   }
 }
 

@@ -853,12 +853,12 @@ export interface EventListListGetParams {
    * @maxItems 10
    */
   search?: Array<
-    | EventListListGetParams.Search
-    | EventListListGetParams.Search2
-    | EventListListGetParams.Search3
-    | EventListListGetParams.Search4
-    | EventListListGetParams.Search5
-    | EventListListGetParams.Search6
+    | EventListListGetParams.UnionMember0
+    | EventListListGetParams.UnionMember1
+    | EventListListGetParams.UnionMember2
+    | EventListListGetParams.UnionMember3
+    | EventListListGetParams.UnionMember4
+    | EventListListGetParams.UnionMember5
   >;
   /**
    * Page number (1-indexed) for offset-based pagination. Limited to offset of 100,000 records. For deep pagination, use cursor-based pagination instead.
@@ -883,7 +883,7 @@ export interface EventListListGetParams {
 }
 
 export namespace EventListListGetParams {
-  export interface Search {
+  export interface UnionMember0 {
     field:
       | 'attacker'
       | 'attackerCountry'
@@ -919,7 +919,7 @@ export namespace EventListListGetParams {
     value: string;
   }
 
-  export interface Search2 {
+  export interface UnionMember1 {
     field:
       | 'attacker'
       | 'attackerCountry'
@@ -944,13 +944,13 @@ export namespace EventListListGetParams {
     value: Array<string>;
   }
 
-  export interface Search3 {
+  export interface UnionMember2 {
     field: 'killChain';
     op: 'equals' | 'not' | 'gt' | 'gte' | 'lt' | 'lte';
     value: number | string;
   }
 
-  export interface Search4 {
+  export interface UnionMember3 {
     field: 'killChain';
     op: 'in';
     /**
@@ -960,13 +960,13 @@ export namespace EventListListGetParams {
     value: Array<number | string>;
   }
 
-  export interface Search5 {
+  export interface UnionMember4 {
     field: 'hasChildren';
     op: 'equals' | 'not' | 'gt' | 'gte' | 'lt' | 'lte';
     value: boolean | 'true' | 'false' | 1 | 0 | '1' | '0';
   }
 
-  export interface Search6 {
+  export interface UnionMember5 {
     field: 'hasChildren';
     op: 'in';
     /**

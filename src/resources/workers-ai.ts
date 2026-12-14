@@ -279,18 +279,18 @@ export interface WorkersAISearch2Params {
 }
 
 export type WorkersAISearch2Response =
-  | WorkersAISearch2Response.WorkersAISearch2ResponseItem
-  | WorkersAISearch2Response.WorkersAISearch2ResponseItem2;
+  | WorkersAISearch2Response.UnionMember0
+  | WorkersAISearch2Response.UnionMember1;
 
 export namespace WorkersAISearch2Response {
-  export interface WorkersAISearch2ResponseItem {
+  export interface UnionMember0 {
     errors: Array<Record<string, unknown>>;
     messages: Array<string>;
     result: Array<Record<string, unknown>>;
     success: boolean;
   }
 
-  export interface WorkersAISearch2ResponseItem2 {
+  export interface UnionMember1 {
     data: Array<Record<string, unknown>>;
   }
 }
@@ -358,16 +358,16 @@ export interface WorkersAIPostRunModelParams {
     | WorkersAIPostRunModelParams.TextToSpeech
     | WorkersAIPostRunModelParams.TextEmbeddings
     | Uploadable
-    | WorkersAIPostRunModelParams.Body
-    | WorkersAIPostRunModelParams.Body2
-    | WorkersAIPostRunModelParams.Body3
+    | WorkersAIPostRunModelParams.UnionMember5
+    | WorkersAIPostRunModelParams.UnionMember7
+    | WorkersAIPostRunModelParams.UnionMember9
     | WorkersAIPostRunModelParams.Prompt
     | WorkersAIPostRunModelParams.Messages
     | WorkersAIPostRunModelParams.Translation
     | WorkersAIPostRunModelParams.Summarization
-    | WorkersAIPostRunModelParams.Body4
-    | WorkersAIPostRunModelParams.Body5
-    | WorkersAIPostRunModelParams.Body6
+    | WorkersAIPostRunModelParams.UnionMember15
+    | WorkersAIPostRunModelParams.UnionMember16
+    | WorkersAIPostRunModelParams.UnionMember17
     | WorkersAIPostRunModelParams.MultimodalEmbeddings;
 }
 
@@ -452,7 +452,7 @@ export namespace WorkersAIPostRunModelParams {
     text: string | Array<string>;
   }
 
-  export interface Body {
+  export interface UnionMember5 {
     /**
      * An array of integers that represent the audio data constrained to 8-bit unsigned integer values
      */
@@ -467,14 +467,14 @@ export namespace WorkersAIPostRunModelParams {
     target_lang?: string;
   }
 
-  export interface Body2 {
+  export interface UnionMember7 {
     /**
      * An array of integers that represent the image data constrained to 8-bit unsigned integer values
      */
     image: Array<number>;
   }
 
-  export interface Body3 {
+  export interface UnionMember9 {
     /**
      * An array of integers that represent the image data constrained to 8-bit unsigned integer values
      */
@@ -615,7 +615,7 @@ export namespace WorkersAIPostRunModelParams {
     /**
      * A list of tools available for the assistant to use.
      */
-    tools?: Array<Messages.Tool | Messages.Tool2>;
+    tools?: Array<Messages.UnionMember0 | Messages.UnionMember1>;
     /**
      * Limits the AI to choose from the top 'k' most probable words. Lower values make responses more focused; higher values introduce more variety and potential surprises.
      * @minimum 1
@@ -632,7 +632,7 @@ export namespace WorkersAIPostRunModelParams {
 
   export namespace Messages {
     export interface Message {
-      content: string | Array<Message.Content>;
+      content: string | Array<Message.UnionMember1>;
       /**
        * The role of the message sender (e.g., 'user', 'assistant', 'system', 'tool').
        */
@@ -640,7 +640,7 @@ export namespace WorkersAIPostRunModelParams {
     }
 
     export namespace Message {
-      export interface Content {
+      export interface UnionMember1 {
         /**
          * Text content
          */
@@ -662,7 +662,7 @@ export namespace WorkersAIPostRunModelParams {
       type?: 'json_object' | 'json_schema';
     }
 
-    export interface Tool {
+    export interface UnionMember0 {
       /**
        * A brief description of what the tool does.
        */
@@ -674,10 +674,10 @@ export namespace WorkersAIPostRunModelParams {
       /**
        * Schema defining the parameters accepted by the tool.
        */
-      parameters: Tool.Parameters;
+      parameters: UnionMember0.Parameters;
     }
 
-    export namespace Tool {
+    export namespace UnionMember0 {
       export interface Parameters {
         /**
          * Definitions of each parameter.
@@ -707,18 +707,18 @@ export namespace WorkersAIPostRunModelParams {
       }
     }
 
-    export interface Tool2 {
+    export interface UnionMember1 {
       /**
        * Details of the function tool.
        */
-      function: Tool2.Function;
+      function: UnionMember1.Function;
       /**
        * Specifies the type of tool (e.g., 'function').
        */
       type: string;
     }
 
-    export namespace Tool2 {
+    export namespace UnionMember1 {
       export interface Function {
         /**
          * A brief description of what the function does.
@@ -795,7 +795,7 @@ export namespace WorkersAIPostRunModelParams {
     max_length?: number;
   }
 
-  export interface Body4 {
+  export interface UnionMember15 {
     image: Array<number> | Uploadable;
     /**
      * Decreases the likelihood of the model repeating the same lines verbatim.
@@ -841,7 +841,7 @@ export namespace WorkersAIPostRunModelParams {
     top_p?: number;
   }
 
-  export interface Body5 {
+  export interface UnionMember16 {
     /**
      * Image in base64 encoded format.
      */
@@ -890,7 +890,7 @@ export namespace WorkersAIPostRunModelParams {
     top_p?: number;
   }
 
-  export interface Body6 {
+  export interface UnionMember17 {
     /**
      * Image in base64 encoded format.
      */
@@ -898,7 +898,7 @@ export namespace WorkersAIPostRunModelParams {
     /**
      * An array of message objects representing the conversation history.
      */
-    messages: Array<Body6.Message>;
+    messages: Array<UnionMember17.Message>;
     /**
      * Decreases the likelihood of the model repeating the same lines verbatim.
      */
@@ -938,9 +938,9 @@ export namespace WorkersAIPostRunModelParams {
     top_p?: number;
   }
 
-  export namespace Body6 {
+  export namespace UnionMember17 {
     export interface Message {
-      content: string | Array<Message.Content>;
+      content: string | Array<Message.UnionMember1>;
       /**
        * The role of the message sender (e.g., 'user', 'assistant', 'system', 'tool').
        */
@@ -948,7 +948,7 @@ export namespace WorkersAIPostRunModelParams {
     }
 
     export namespace Message {
-      export interface Content {
+      export interface UnionMember1 {
         /**
          * Type of the content part (e.g. 'text', 'image_url').
          */
@@ -956,14 +956,14 @@ export namespace WorkersAIPostRunModelParams {
         /**
          * Image URL object (when type is 'image_url').
          */
-        image_url?: Content.ImageURL;
+        image_url?: UnionMember1.ImageURL;
         /**
          * Text content (when type is 'text').
          */
         text?: string;
       }
 
-      export namespace Content {
+      export namespace UnionMember1 {
         export interface ImageURL {
           /**
            * Image URI with data (e.g. data:image/jpeg;base64,/9j/...).
@@ -988,12 +988,12 @@ export interface WorkersAIPostRunModelResponse {
   result?:
     | Array<WorkersAIPostRunModelResponse.TextClassification>
     | Blob
-    | WorkersAIPostRunModelResponse.Result
+    | WorkersAIPostRunModelResponse.UnionMember2
     | WorkersAIPostRunModelResponse.TextEmbeddings
     | WorkersAIPostRunModelResponse.AutomaticSpeechRecognition
     | Array<WorkersAIPostRunModelResponse.ImageClassification>
     | Array<WorkersAIPostRunModelResponse.ObjectDetection>
-    | WorkersAIPostRunModelResponse.Result2
+    | WorkersAIPostRunModelResponse.UnionMember8
     | WorkersAIPostRunModelResponse.Translation
     | WorkersAIPostRunModelResponse.Summarization
     | WorkersAIPostRunModelResponse.ImageToText
@@ -1013,7 +1013,7 @@ export namespace WorkersAIPostRunModelResponse {
     score?: number;
   }
 
-  export interface Result {
+  export interface UnionMember2 {
     /**
      * The generated audio in MP3 format, base64-encoded
      */
@@ -1099,7 +1099,7 @@ export namespace WorkersAIPostRunModelResponse {
     }
   }
 
-  export interface Result2 {
+  export interface UnionMember8 {
     /**
      * The generated text response from the model
      */
@@ -1107,14 +1107,14 @@ export namespace WorkersAIPostRunModelResponse {
     /**
      * An array of tool calls requests made during the response generation
      */
-    tool_calls?: Array<Result2.ToolCall>;
+    tool_calls?: Array<UnionMember8.ToolCall>;
     /**
      * Usage statistics for the inference request
      */
-    usage?: Result2.Usage;
+    usage?: UnionMember8.Usage;
   }
 
-  export namespace Result2 {
+  export namespace UnionMember8 {
     export interface ToolCall {
       /**
        * The arguments passed to be passed to the tool call request

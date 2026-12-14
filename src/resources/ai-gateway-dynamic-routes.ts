@@ -349,7 +349,12 @@ export namespace AIGatewayDynamicRouteAigConfigListResponse {
       created_at: string;
       deployment: Route.Deployment;
       elements: Array<
-        Route.Element | Route.Element2 | Route.Element3 | Route.Element4 | Route.Element5 | Route.Element6
+        | Route.UnionMember0
+        | Route.UnionMember1
+        | Route.UnionMember2
+        | Route.UnionMember3
+        | Route.UnionMember4
+        | Route.UnionMember5
       >;
       gateway_id: string;
       id: string;
@@ -368,13 +373,13 @@ export namespace AIGatewayDynamicRouteAigConfigListResponse {
         version_id: string;
       }
 
-      export interface Element {
+      export interface UnionMember0 {
         id: string;
-        outputs: Element.Outputs;
+        outputs: UnionMember0.Outputs;
         type: 'start';
       }
 
-      export namespace Element {
+      export namespace UnionMember0 {
         export interface Outputs {
           next: Outputs.Next;
         }
@@ -386,14 +391,14 @@ export namespace AIGatewayDynamicRouteAigConfigListResponse {
         }
       }
 
-      export interface Element2 {
+      export interface UnionMember1 {
         id: string;
-        outputs: Element2.Outputs;
-        properties: Element2.Properties;
+        outputs: UnionMember1.Outputs;
+        properties: UnionMember1.Properties;
         type: 'conditional';
       }
 
-      export namespace Element2 {
+      export namespace UnionMember1 {
         export interface Outputs {
           false: Outputs.False;
           true: Outputs.True;
@@ -414,26 +419,26 @@ export namespace AIGatewayDynamicRouteAigConfigListResponse {
         }
       }
 
-      export interface Element3 {
+      export interface UnionMember2 {
         id: string;
-        outputs: Record<string, Element3.Outputs>;
+        outputs: Record<string, UnionMember2.Outputs>;
         type: 'percentage';
       }
 
-      export namespace Element3 {
+      export namespace UnionMember2 {
         export interface Outputs {
           elementId: string;
         }
       }
 
-      export interface Element4 {
+      export interface UnionMember3 {
         id: string;
-        outputs: Element4.Outputs;
-        properties: Element4.Properties;
+        outputs: UnionMember3.Outputs;
+        properties: UnionMember3.Properties;
         type: 'rate';
       }
 
-      export namespace Element4 {
+      export namespace UnionMember3 {
         export interface Outputs {
           fallback: Outputs.Fallback;
           success: Outputs.Success;
@@ -457,14 +462,14 @@ export namespace AIGatewayDynamicRouteAigConfigListResponse {
         }
       }
 
-      export interface Element5 {
+      export interface UnionMember4 {
         id: string;
-        outputs: Element5.Outputs;
-        properties: Element5.Properties;
+        outputs: UnionMember4.Outputs;
+        properties: UnionMember4.Properties;
         type: 'model';
       }
 
-      export namespace Element5 {
+      export namespace UnionMember4 {
         export interface Outputs {
           fallback: Outputs.Fallback;
           success: Outputs.Success;
@@ -488,13 +493,13 @@ export namespace AIGatewayDynamicRouteAigConfigListResponse {
         }
       }
 
-      export interface Element6 {
+      export interface UnionMember5 {
         id: string;
-        outputs: Record<string, Element6.Outputs>;
+        outputs: Record<string, UnionMember5.Outputs>;
         type: 'end';
       }
 
-      export namespace Element6 {
+      export namespace UnionMember5 {
         export interface Outputs {
           elementId: string;
         }
@@ -520,12 +525,12 @@ export interface AIGatewayDynamicRouteAigConfigPostParams {
    * Body param
    */
   elements: Array<
-    | AIGatewayDynamicRouteAigConfigPostParams.Element
-    | AIGatewayDynamicRouteAigConfigPostParams.Element2
-    | AIGatewayDynamicRouteAigConfigPostParams.Element3
-    | AIGatewayDynamicRouteAigConfigPostParams.Element4
-    | AIGatewayDynamicRouteAigConfigPostParams.Element5
-    | AIGatewayDynamicRouteAigConfigPostParams.Element6
+    | AIGatewayDynamicRouteAigConfigPostParams.UnionMember0
+    | AIGatewayDynamicRouteAigConfigPostParams.UnionMember1
+    | AIGatewayDynamicRouteAigConfigPostParams.UnionMember2
+    | AIGatewayDynamicRouteAigConfigPostParams.UnionMember3
+    | AIGatewayDynamicRouteAigConfigPostParams.UnionMember4
+    | AIGatewayDynamicRouteAigConfigPostParams.UnionMember5
   >;
   /**
    * Body param
@@ -534,13 +539,13 @@ export interface AIGatewayDynamicRouteAigConfigPostParams {
 }
 
 export namespace AIGatewayDynamicRouteAigConfigPostParams {
-  export interface Element {
+  export interface UnionMember0 {
     id: string;
-    outputs: Element.Outputs;
+    outputs: UnionMember0.Outputs;
     type: 'start';
   }
 
-  export namespace Element {
+  export namespace UnionMember0 {
     export interface Outputs {
       next: Outputs.Next;
     }
@@ -552,14 +557,14 @@ export namespace AIGatewayDynamicRouteAigConfigPostParams {
     }
   }
 
-  export interface Element2 {
+  export interface UnionMember1 {
     id: string;
-    outputs: Element2.Outputs;
-    properties: Element2.Properties;
+    outputs: UnionMember1.Outputs;
+    properties: UnionMember1.Properties;
     type: 'conditional';
   }
 
-  export namespace Element2 {
+  export namespace UnionMember1 {
     export interface Outputs {
       false: Outputs.False;
       true: Outputs.True;
@@ -580,26 +585,26 @@ export namespace AIGatewayDynamicRouteAigConfigPostParams {
     }
   }
 
-  export interface Element3 {
+  export interface UnionMember2 {
     id: string;
-    outputs: Record<string, Element3.Outputs>;
+    outputs: Record<string, UnionMember2.Outputs>;
     type: 'percentage';
   }
 
-  export namespace Element3 {
+  export namespace UnionMember2 {
     export interface Outputs {
       elementId: string;
     }
   }
 
-  export interface Element4 {
+  export interface UnionMember3 {
     id: string;
-    outputs: Element4.Outputs;
-    properties: Element4.Properties;
+    outputs: UnionMember3.Outputs;
+    properties: UnionMember3.Properties;
     type: 'rate';
   }
 
-  export namespace Element4 {
+  export namespace UnionMember3 {
     export interface Outputs {
       fallback: Outputs.Fallback;
       success: Outputs.Success;
@@ -623,14 +628,14 @@ export namespace AIGatewayDynamicRouteAigConfigPostParams {
     }
   }
 
-  export interface Element5 {
+  export interface UnionMember4 {
     id: string;
-    outputs: Element5.Outputs;
-    properties: Element5.Properties;
+    outputs: UnionMember4.Outputs;
+    properties: UnionMember4.Properties;
     type: 'model';
   }
 
-  export namespace Element5 {
+  export namespace UnionMember4 {
     export interface Outputs {
       fallback: Outputs.Fallback;
       success: Outputs.Success;
@@ -654,13 +659,13 @@ export namespace AIGatewayDynamicRouteAigConfigPostParams {
     }
   }
 
-  export interface Element6 {
+  export interface UnionMember5 {
     id: string;
-    outputs: Record<string, Element6.Outputs>;
+    outputs: Record<string, UnionMember5.Outputs>;
     type: 'end';
   }
 
-  export namespace Element6 {
+  export namespace UnionMember5 {
     export interface Outputs {
       elementId: string;
     }
@@ -680,7 +685,12 @@ export namespace AIGatewayDynamicRouteAigConfigPostResponse {
     created_at: string;
     deployment: Result.Deployment;
     elements: Array<
-      Result.Element | Result.Element2 | Result.Element3 | Result.Element4 | Result.Element5 | Result.Element6
+      | Result.UnionMember0
+      | Result.UnionMember1
+      | Result.UnionMember2
+      | Result.UnionMember3
+      | Result.UnionMember4
+      | Result.UnionMember5
     >;
     gateway_id: string;
     id: string;
@@ -699,13 +709,13 @@ export namespace AIGatewayDynamicRouteAigConfigPostResponse {
       version_id: string;
     }
 
-    export interface Element {
+    export interface UnionMember0 {
       id: string;
-      outputs: Element.Outputs;
+      outputs: UnionMember0.Outputs;
       type: 'start';
     }
 
-    export namespace Element {
+    export namespace UnionMember0 {
       export interface Outputs {
         next: Outputs.Next;
       }
@@ -717,14 +727,14 @@ export namespace AIGatewayDynamicRouteAigConfigPostResponse {
       }
     }
 
-    export interface Element2 {
+    export interface UnionMember1 {
       id: string;
-      outputs: Element2.Outputs;
-      properties: Element2.Properties;
+      outputs: UnionMember1.Outputs;
+      properties: UnionMember1.Properties;
       type: 'conditional';
     }
 
-    export namespace Element2 {
+    export namespace UnionMember1 {
       export interface Outputs {
         false: Outputs.False;
         true: Outputs.True;
@@ -745,26 +755,26 @@ export namespace AIGatewayDynamicRouteAigConfigPostResponse {
       }
     }
 
-    export interface Element3 {
+    export interface UnionMember2 {
       id: string;
-      outputs: Record<string, Element3.Outputs>;
+      outputs: Record<string, UnionMember2.Outputs>;
       type: 'percentage';
     }
 
-    export namespace Element3 {
+    export namespace UnionMember2 {
       export interface Outputs {
         elementId: string;
       }
     }
 
-    export interface Element4 {
+    export interface UnionMember3 {
       id: string;
-      outputs: Element4.Outputs;
-      properties: Element4.Properties;
+      outputs: UnionMember3.Outputs;
+      properties: UnionMember3.Properties;
       type: 'rate';
     }
 
-    export namespace Element4 {
+    export namespace UnionMember3 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -788,14 +798,14 @@ export namespace AIGatewayDynamicRouteAigConfigPostResponse {
       }
     }
 
-    export interface Element5 {
+    export interface UnionMember4 {
       id: string;
-      outputs: Element5.Outputs;
-      properties: Element5.Properties;
+      outputs: UnionMember4.Outputs;
+      properties: UnionMember4.Properties;
       type: 'model';
     }
 
-    export namespace Element5 {
+    export namespace UnionMember4 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -819,13 +829,13 @@ export namespace AIGatewayDynamicRouteAigConfigPostResponse {
       }
     }
 
-    export interface Element6 {
+    export interface UnionMember5 {
       id: string;
-      outputs: Record<string, Element6.Outputs>;
+      outputs: Record<string, UnionMember5.Outputs>;
       type: 'end';
     }
 
-    export namespace Element6 {
+    export namespace UnionMember5 {
       export interface Outputs {
         elementId: string;
       }
@@ -858,7 +868,12 @@ export namespace AIGatewayDynamicRouteAigConfigDeleteResponse {
      */
     created_at: string;
     elements: Array<
-      Result.Element | Result.Element2 | Result.Element3 | Result.Element4 | Result.Element5 | Result.Element6
+      | Result.UnionMember0
+      | Result.UnionMember1
+      | Result.UnionMember2
+      | Result.UnionMember3
+      | Result.UnionMember4
+      | Result.UnionMember5
     >;
     gateway_id: string;
     id: string;
@@ -870,13 +885,13 @@ export namespace AIGatewayDynamicRouteAigConfigDeleteResponse {
   }
 
   export namespace Result {
-    export interface Element {
+    export interface UnionMember0 {
       id: string;
-      outputs: Element.Outputs;
+      outputs: UnionMember0.Outputs;
       type: 'start';
     }
 
-    export namespace Element {
+    export namespace UnionMember0 {
       export interface Outputs {
         next: Outputs.Next;
       }
@@ -888,14 +903,14 @@ export namespace AIGatewayDynamicRouteAigConfigDeleteResponse {
       }
     }
 
-    export interface Element2 {
+    export interface UnionMember1 {
       id: string;
-      outputs: Element2.Outputs;
-      properties: Element2.Properties;
+      outputs: UnionMember1.Outputs;
+      properties: UnionMember1.Properties;
       type: 'conditional';
     }
 
-    export namespace Element2 {
+    export namespace UnionMember1 {
       export interface Outputs {
         false: Outputs.False;
         true: Outputs.True;
@@ -916,26 +931,26 @@ export namespace AIGatewayDynamicRouteAigConfigDeleteResponse {
       }
     }
 
-    export interface Element3 {
+    export interface UnionMember2 {
       id: string;
-      outputs: Record<string, Element3.Outputs>;
+      outputs: Record<string, UnionMember2.Outputs>;
       type: 'percentage';
     }
 
-    export namespace Element3 {
+    export namespace UnionMember2 {
       export interface Outputs {
         elementId: string;
       }
     }
 
-    export interface Element4 {
+    export interface UnionMember3 {
       id: string;
-      outputs: Element4.Outputs;
-      properties: Element4.Properties;
+      outputs: UnionMember3.Outputs;
+      properties: UnionMember3.Properties;
       type: 'rate';
     }
 
-    export namespace Element4 {
+    export namespace UnionMember3 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -959,14 +974,14 @@ export namespace AIGatewayDynamicRouteAigConfigDeleteResponse {
       }
     }
 
-    export interface Element5 {
+    export interface UnionMember4 {
       id: string;
-      outputs: Element5.Outputs;
-      properties: Element5.Properties;
+      outputs: UnionMember4.Outputs;
+      properties: UnionMember4.Properties;
       type: 'model';
     }
 
-    export namespace Element5 {
+    export namespace UnionMember4 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -990,13 +1005,13 @@ export namespace AIGatewayDynamicRouteAigConfigDeleteResponse {
       }
     }
 
-    export interface Element6 {
+    export interface UnionMember5 {
       id: string;
-      outputs: Record<string, Element6.Outputs>;
+      outputs: Record<string, UnionMember5.Outputs>;
       type: 'end';
     }
 
-    export namespace Element6 {
+    export namespace UnionMember5 {
       export interface Outputs {
         elementId: string;
       }
@@ -1022,7 +1037,12 @@ export namespace AIGatewayDynamicRouteAigConfigGetResponse {
     created_at: string;
     deployment: Result.Deployment;
     elements: Array<
-      Result.Element | Result.Element2 | Result.Element3 | Result.Element4 | Result.Element5 | Result.Element6
+      | Result.UnionMember0
+      | Result.UnionMember1
+      | Result.UnionMember2
+      | Result.UnionMember3
+      | Result.UnionMember4
+      | Result.UnionMember5
     >;
     gateway_id: string;
     id: string;
@@ -1041,13 +1061,13 @@ export namespace AIGatewayDynamicRouteAigConfigGetResponse {
       version_id: string;
     }
 
-    export interface Element {
+    export interface UnionMember0 {
       id: string;
-      outputs: Element.Outputs;
+      outputs: UnionMember0.Outputs;
       type: 'start';
     }
 
-    export namespace Element {
+    export namespace UnionMember0 {
       export interface Outputs {
         next: Outputs.Next;
       }
@@ -1059,14 +1079,14 @@ export namespace AIGatewayDynamicRouteAigConfigGetResponse {
       }
     }
 
-    export interface Element2 {
+    export interface UnionMember1 {
       id: string;
-      outputs: Element2.Outputs;
-      properties: Element2.Properties;
+      outputs: UnionMember1.Outputs;
+      properties: UnionMember1.Properties;
       type: 'conditional';
     }
 
-    export namespace Element2 {
+    export namespace UnionMember1 {
       export interface Outputs {
         false: Outputs.False;
         true: Outputs.True;
@@ -1087,26 +1107,26 @@ export namespace AIGatewayDynamicRouteAigConfigGetResponse {
       }
     }
 
-    export interface Element3 {
+    export interface UnionMember2 {
       id: string;
-      outputs: Record<string, Element3.Outputs>;
+      outputs: Record<string, UnionMember2.Outputs>;
       type: 'percentage';
     }
 
-    export namespace Element3 {
+    export namespace UnionMember2 {
       export interface Outputs {
         elementId: string;
       }
     }
 
-    export interface Element4 {
+    export interface UnionMember3 {
       id: string;
-      outputs: Element4.Outputs;
-      properties: Element4.Properties;
+      outputs: UnionMember3.Outputs;
+      properties: UnionMember3.Properties;
       type: 'rate';
     }
 
-    export namespace Element4 {
+    export namespace UnionMember3 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -1130,14 +1150,14 @@ export namespace AIGatewayDynamicRouteAigConfigGetResponse {
       }
     }
 
-    export interface Element5 {
+    export interface UnionMember4 {
       id: string;
-      outputs: Element5.Outputs;
-      properties: Element5.Properties;
+      outputs: UnionMember4.Outputs;
+      properties: UnionMember4.Properties;
       type: 'model';
     }
 
-    export namespace Element5 {
+    export namespace UnionMember4 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -1161,13 +1181,13 @@ export namespace AIGatewayDynamicRouteAigConfigGetResponse {
       }
     }
 
-    export interface Element6 {
+    export interface UnionMember5 {
       id: string;
-      outputs: Record<string, Element6.Outputs>;
+      outputs: Record<string, UnionMember5.Outputs>;
       type: 'end';
     }
 
-    export namespace Element6 {
+    export namespace UnionMember5 {
       export interface Outputs {
         elementId: string;
       }
@@ -1212,7 +1232,12 @@ export namespace AIGatewayDynamicRouteAigConfigUpdateResponse {
     created_at: string;
     deployment: Route.Deployment;
     elements: Array<
-      Route.Element | Route.Element2 | Route.Element3 | Route.Element4 | Route.Element5 | Route.Element6
+      | Route.UnionMember0
+      | Route.UnionMember1
+      | Route.UnionMember2
+      | Route.UnionMember3
+      | Route.UnionMember4
+      | Route.UnionMember5
     >;
     gateway_id: string;
     id: string;
@@ -1231,13 +1256,13 @@ export namespace AIGatewayDynamicRouteAigConfigUpdateResponse {
       version_id: string;
     }
 
-    export interface Element {
+    export interface UnionMember0 {
       id: string;
-      outputs: Element.Outputs;
+      outputs: UnionMember0.Outputs;
       type: 'start';
     }
 
-    export namespace Element {
+    export namespace UnionMember0 {
       export interface Outputs {
         next: Outputs.Next;
       }
@@ -1249,14 +1274,14 @@ export namespace AIGatewayDynamicRouteAigConfigUpdateResponse {
       }
     }
 
-    export interface Element2 {
+    export interface UnionMember1 {
       id: string;
-      outputs: Element2.Outputs;
-      properties: Element2.Properties;
+      outputs: UnionMember1.Outputs;
+      properties: UnionMember1.Properties;
       type: 'conditional';
     }
 
-    export namespace Element2 {
+    export namespace UnionMember1 {
       export interface Outputs {
         false: Outputs.False;
         true: Outputs.True;
@@ -1277,26 +1302,26 @@ export namespace AIGatewayDynamicRouteAigConfigUpdateResponse {
       }
     }
 
-    export interface Element3 {
+    export interface UnionMember2 {
       id: string;
-      outputs: Record<string, Element3.Outputs>;
+      outputs: Record<string, UnionMember2.Outputs>;
       type: 'percentage';
     }
 
-    export namespace Element3 {
+    export namespace UnionMember2 {
       export interface Outputs {
         elementId: string;
       }
     }
 
-    export interface Element4 {
+    export interface UnionMember3 {
       id: string;
-      outputs: Element4.Outputs;
-      properties: Element4.Properties;
+      outputs: UnionMember3.Outputs;
+      properties: UnionMember3.Properties;
       type: 'rate';
     }
 
-    export namespace Element4 {
+    export namespace UnionMember3 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -1320,14 +1345,14 @@ export namespace AIGatewayDynamicRouteAigConfigUpdateResponse {
       }
     }
 
-    export interface Element5 {
+    export interface UnionMember4 {
       id: string;
-      outputs: Element5.Outputs;
-      properties: Element5.Properties;
+      outputs: UnionMember4.Outputs;
+      properties: UnionMember4.Properties;
       type: 'model';
     }
 
-    export namespace Element5 {
+    export namespace UnionMember4 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -1351,13 +1376,13 @@ export namespace AIGatewayDynamicRouteAigConfigUpdateResponse {
       }
     }
 
-    export interface Element6 {
+    export interface UnionMember5 {
       id: string;
-      outputs: Record<string, Element6.Outputs>;
+      outputs: Record<string, UnionMember5.Outputs>;
       type: 'end';
     }
 
-    export namespace Element6 {
+    export namespace UnionMember5 {
       export interface Outputs {
         elementId: string;
       }
@@ -1428,7 +1453,12 @@ export namespace AIGatewayDynamicRouteAigConfigPostDeploymentResponse {
      */
     created_at: string;
     elements: Array<
-      Result.Element | Result.Element2 | Result.Element3 | Result.Element4 | Result.Element5 | Result.Element6
+      | Result.UnionMember0
+      | Result.UnionMember1
+      | Result.UnionMember2
+      | Result.UnionMember3
+      | Result.UnionMember4
+      | Result.UnionMember5
     >;
     gateway_id: string;
     id: string;
@@ -1440,13 +1470,13 @@ export namespace AIGatewayDynamicRouteAigConfigPostDeploymentResponse {
   }
 
   export namespace Result {
-    export interface Element {
+    export interface UnionMember0 {
       id: string;
-      outputs: Element.Outputs;
+      outputs: UnionMember0.Outputs;
       type: 'start';
     }
 
-    export namespace Element {
+    export namespace UnionMember0 {
       export interface Outputs {
         next: Outputs.Next;
       }
@@ -1458,14 +1488,14 @@ export namespace AIGatewayDynamicRouteAigConfigPostDeploymentResponse {
       }
     }
 
-    export interface Element2 {
+    export interface UnionMember1 {
       id: string;
-      outputs: Element2.Outputs;
-      properties: Element2.Properties;
+      outputs: UnionMember1.Outputs;
+      properties: UnionMember1.Properties;
       type: 'conditional';
     }
 
-    export namespace Element2 {
+    export namespace UnionMember1 {
       export interface Outputs {
         false: Outputs.False;
         true: Outputs.True;
@@ -1486,26 +1516,26 @@ export namespace AIGatewayDynamicRouteAigConfigPostDeploymentResponse {
       }
     }
 
-    export interface Element3 {
+    export interface UnionMember2 {
       id: string;
-      outputs: Record<string, Element3.Outputs>;
+      outputs: Record<string, UnionMember2.Outputs>;
       type: 'percentage';
     }
 
-    export namespace Element3 {
+    export namespace UnionMember2 {
       export interface Outputs {
         elementId: string;
       }
     }
 
-    export interface Element4 {
+    export interface UnionMember3 {
       id: string;
-      outputs: Element4.Outputs;
-      properties: Element4.Properties;
+      outputs: UnionMember3.Outputs;
+      properties: UnionMember3.Properties;
       type: 'rate';
     }
 
-    export namespace Element4 {
+    export namespace UnionMember3 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -1529,14 +1559,14 @@ export namespace AIGatewayDynamicRouteAigConfigPostDeploymentResponse {
       }
     }
 
-    export interface Element5 {
+    export interface UnionMember4 {
       id: string;
-      outputs: Element5.Outputs;
-      properties: Element5.Properties;
+      outputs: UnionMember4.Outputs;
+      properties: UnionMember4.Properties;
       type: 'model';
     }
 
-    export namespace Element5 {
+    export namespace UnionMember4 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -1560,13 +1590,13 @@ export namespace AIGatewayDynamicRouteAigConfigPostDeploymentResponse {
       }
     }
 
-    export interface Element6 {
+    export interface UnionMember5 {
       id: string;
-      outputs: Record<string, Element6.Outputs>;
+      outputs: Record<string, UnionMember5.Outputs>;
       type: 'end';
     }
 
-    export namespace Element6 {
+    export namespace UnionMember5 {
       export interface Outputs {
         elementId: string;
       }
@@ -1617,23 +1647,23 @@ export interface AIGatewayDynamicRouteAigConfigPostVersionParams {
    * Body param
    */
   elements: Array<
-    | AIGatewayDynamicRouteAigConfigPostVersionParams.Element
-    | AIGatewayDynamicRouteAigConfigPostVersionParams.Element2
-    | AIGatewayDynamicRouteAigConfigPostVersionParams.Element3
-    | AIGatewayDynamicRouteAigConfigPostVersionParams.Element4
-    | AIGatewayDynamicRouteAigConfigPostVersionParams.Element5
-    | AIGatewayDynamicRouteAigConfigPostVersionParams.Element6
+    | AIGatewayDynamicRouteAigConfigPostVersionParams.UnionMember0
+    | AIGatewayDynamicRouteAigConfigPostVersionParams.UnionMember1
+    | AIGatewayDynamicRouteAigConfigPostVersionParams.UnionMember2
+    | AIGatewayDynamicRouteAigConfigPostVersionParams.UnionMember3
+    | AIGatewayDynamicRouteAigConfigPostVersionParams.UnionMember4
+    | AIGatewayDynamicRouteAigConfigPostVersionParams.UnionMember5
   >;
 }
 
 export namespace AIGatewayDynamicRouteAigConfigPostVersionParams {
-  export interface Element {
+  export interface UnionMember0 {
     id: string;
-    outputs: Element.Outputs;
+    outputs: UnionMember0.Outputs;
     type: 'start';
   }
 
-  export namespace Element {
+  export namespace UnionMember0 {
     export interface Outputs {
       next: Outputs.Next;
     }
@@ -1645,14 +1675,14 @@ export namespace AIGatewayDynamicRouteAigConfigPostVersionParams {
     }
   }
 
-  export interface Element2 {
+  export interface UnionMember1 {
     id: string;
-    outputs: Element2.Outputs;
-    properties: Element2.Properties;
+    outputs: UnionMember1.Outputs;
+    properties: UnionMember1.Properties;
     type: 'conditional';
   }
 
-  export namespace Element2 {
+  export namespace UnionMember1 {
     export interface Outputs {
       false: Outputs.False;
       true: Outputs.True;
@@ -1673,26 +1703,26 @@ export namespace AIGatewayDynamicRouteAigConfigPostVersionParams {
     }
   }
 
-  export interface Element3 {
+  export interface UnionMember2 {
     id: string;
-    outputs: Record<string, Element3.Outputs>;
+    outputs: Record<string, UnionMember2.Outputs>;
     type: 'percentage';
   }
 
-  export namespace Element3 {
+  export namespace UnionMember2 {
     export interface Outputs {
       elementId: string;
     }
   }
 
-  export interface Element4 {
+  export interface UnionMember3 {
     id: string;
-    outputs: Element4.Outputs;
-    properties: Element4.Properties;
+    outputs: UnionMember3.Outputs;
+    properties: UnionMember3.Properties;
     type: 'rate';
   }
 
-  export namespace Element4 {
+  export namespace UnionMember3 {
     export interface Outputs {
       fallback: Outputs.Fallback;
       success: Outputs.Success;
@@ -1716,14 +1746,14 @@ export namespace AIGatewayDynamicRouteAigConfigPostVersionParams {
     }
   }
 
-  export interface Element5 {
+  export interface UnionMember4 {
     id: string;
-    outputs: Element5.Outputs;
-    properties: Element5.Properties;
+    outputs: UnionMember4.Outputs;
+    properties: UnionMember4.Properties;
     type: 'model';
   }
 
-  export namespace Element5 {
+  export namespace UnionMember4 {
     export interface Outputs {
       fallback: Outputs.Fallback;
       success: Outputs.Success;
@@ -1747,13 +1777,13 @@ export namespace AIGatewayDynamicRouteAigConfigPostVersionParams {
     }
   }
 
-  export interface Element6 {
+  export interface UnionMember5 {
     id: string;
-    outputs: Record<string, Element6.Outputs>;
+    outputs: Record<string, UnionMember5.Outputs>;
     type: 'end';
   }
 
-  export namespace Element6 {
+  export namespace UnionMember5 {
     export interface Outputs {
       elementId: string;
     }
@@ -1772,7 +1802,12 @@ export namespace AIGatewayDynamicRouteAigConfigPostVersionResponse {
      */
     created_at: string;
     elements: Array<
-      Result.Element | Result.Element2 | Result.Element3 | Result.Element4 | Result.Element5 | Result.Element6
+      | Result.UnionMember0
+      | Result.UnionMember1
+      | Result.UnionMember2
+      | Result.UnionMember3
+      | Result.UnionMember4
+      | Result.UnionMember5
     >;
     gateway_id: string;
     id: string;
@@ -1784,13 +1819,13 @@ export namespace AIGatewayDynamicRouteAigConfigPostVersionResponse {
   }
 
   export namespace Result {
-    export interface Element {
+    export interface UnionMember0 {
       id: string;
-      outputs: Element.Outputs;
+      outputs: UnionMember0.Outputs;
       type: 'start';
     }
 
-    export namespace Element {
+    export namespace UnionMember0 {
       export interface Outputs {
         next: Outputs.Next;
       }
@@ -1802,14 +1837,14 @@ export namespace AIGatewayDynamicRouteAigConfigPostVersionResponse {
       }
     }
 
-    export interface Element2 {
+    export interface UnionMember1 {
       id: string;
-      outputs: Element2.Outputs;
-      properties: Element2.Properties;
+      outputs: UnionMember1.Outputs;
+      properties: UnionMember1.Properties;
       type: 'conditional';
     }
 
-    export namespace Element2 {
+    export namespace UnionMember1 {
       export interface Outputs {
         false: Outputs.False;
         true: Outputs.True;
@@ -1830,26 +1865,26 @@ export namespace AIGatewayDynamicRouteAigConfigPostVersionResponse {
       }
     }
 
-    export interface Element3 {
+    export interface UnionMember2 {
       id: string;
-      outputs: Record<string, Element3.Outputs>;
+      outputs: Record<string, UnionMember2.Outputs>;
       type: 'percentage';
     }
 
-    export namespace Element3 {
+    export namespace UnionMember2 {
       export interface Outputs {
         elementId: string;
       }
     }
 
-    export interface Element4 {
+    export interface UnionMember3 {
       id: string;
-      outputs: Element4.Outputs;
-      properties: Element4.Properties;
+      outputs: UnionMember3.Outputs;
+      properties: UnionMember3.Properties;
       type: 'rate';
     }
 
-    export namespace Element4 {
+    export namespace UnionMember3 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -1873,14 +1908,14 @@ export namespace AIGatewayDynamicRouteAigConfigPostVersionResponse {
       }
     }
 
-    export interface Element5 {
+    export interface UnionMember4 {
       id: string;
-      outputs: Element5.Outputs;
-      properties: Element5.Properties;
+      outputs: UnionMember4.Outputs;
+      properties: UnionMember4.Properties;
       type: 'model';
     }
 
-    export namespace Element5 {
+    export namespace UnionMember4 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -1904,13 +1939,13 @@ export namespace AIGatewayDynamicRouteAigConfigPostVersionResponse {
       }
     }
 
-    export interface Element6 {
+    export interface UnionMember5 {
       id: string;
-      outputs: Record<string, Element6.Outputs>;
+      outputs: Record<string, UnionMember5.Outputs>;
       type: 'end';
     }
 
-    export namespace Element6 {
+    export namespace UnionMember5 {
       export interface Outputs {
         elementId: string;
       }
@@ -1935,7 +1970,12 @@ export namespace AIGatewayDynamicRouteAigConfigGetVersionResponse {
     created_at: string;
     data: string;
     elements: Array<
-      Result.Element | Result.Element2 | Result.Element3 | Result.Element4 | Result.Element5 | Result.Element6
+      | Result.UnionMember0
+      | Result.UnionMember1
+      | Result.UnionMember2
+      | Result.UnionMember3
+      | Result.UnionMember4
+      | Result.UnionMember5
     >;
     gateway_id: string;
     id: string;
@@ -1949,13 +1989,13 @@ export namespace AIGatewayDynamicRouteAigConfigGetVersionResponse {
   }
 
   export namespace Result {
-    export interface Element {
+    export interface UnionMember0 {
       id: string;
-      outputs: Element.Outputs;
+      outputs: UnionMember0.Outputs;
       type: 'start';
     }
 
-    export namespace Element {
+    export namespace UnionMember0 {
       export interface Outputs {
         next: Outputs.Next;
       }
@@ -1967,14 +2007,14 @@ export namespace AIGatewayDynamicRouteAigConfigGetVersionResponse {
       }
     }
 
-    export interface Element2 {
+    export interface UnionMember1 {
       id: string;
-      outputs: Element2.Outputs;
-      properties: Element2.Properties;
+      outputs: UnionMember1.Outputs;
+      properties: UnionMember1.Properties;
       type: 'conditional';
     }
 
-    export namespace Element2 {
+    export namespace UnionMember1 {
       export interface Outputs {
         false: Outputs.False;
         true: Outputs.True;
@@ -1995,26 +2035,26 @@ export namespace AIGatewayDynamicRouteAigConfigGetVersionResponse {
       }
     }
 
-    export interface Element3 {
+    export interface UnionMember2 {
       id: string;
-      outputs: Record<string, Element3.Outputs>;
+      outputs: Record<string, UnionMember2.Outputs>;
       type: 'percentage';
     }
 
-    export namespace Element3 {
+    export namespace UnionMember2 {
       export interface Outputs {
         elementId: string;
       }
     }
 
-    export interface Element4 {
+    export interface UnionMember3 {
       id: string;
-      outputs: Element4.Outputs;
-      properties: Element4.Properties;
+      outputs: UnionMember3.Outputs;
+      properties: UnionMember3.Properties;
       type: 'rate';
     }
 
-    export namespace Element4 {
+    export namespace UnionMember3 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -2038,14 +2078,14 @@ export namespace AIGatewayDynamicRouteAigConfigGetVersionResponse {
       }
     }
 
-    export interface Element5 {
+    export interface UnionMember4 {
       id: string;
-      outputs: Element5.Outputs;
-      properties: Element5.Properties;
+      outputs: UnionMember4.Outputs;
+      properties: UnionMember4.Properties;
       type: 'model';
     }
 
-    export namespace Element5 {
+    export namespace UnionMember4 {
       export interface Outputs {
         fallback: Outputs.Fallback;
         success: Outputs.Success;
@@ -2069,13 +2109,13 @@ export namespace AIGatewayDynamicRouteAigConfigGetVersionResponse {
       }
     }
 
-    export interface Element6 {
+    export interface UnionMember5 {
       id: string;
-      outputs: Record<string, Element6.Outputs>;
+      outputs: Record<string, UnionMember5.Outputs>;
       type: 'end';
     }
 
-    export namespace Element6 {
+    export namespace UnionMember5 {
       export interface Outputs {
         elementId: string;
       }
